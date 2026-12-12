@@ -45,3 +45,30 @@ clean_email = messy_email.strip().lower()
 
 print(f"Original email: '{messy_email}'")
 print(f"Cleaned email: '{clean_email}'")
+
+# .upper() - converts all characters to uppercase.
+name_badge = clean_name.upper()
+print(f'Name badge: {name_badge}')
+
+# .capitalize() - returns a new string with the first character as uppercase.
+job_title = 'sOFTWARE ENGINEER'
+clean_title = job_title.capitalize()
+print(f'Job title: {clean_title}')
+
+# find the username and print the email and username from clean data
+at_pos = clean_email.find('@')
+email_user = clean_email[:at_pos]
+print(f'Email: {clean_email}')
+print(f'Username: {email_user}')
+
+# .replace(old, new) - replaces every occurrence of the substring old with
+#                      another, new. Can be chained.
+display_name = email_user.replace('.', ' ').title()
+print(f'Display name: {display_name}')
+
+# can also be used to remove unwanted characters
+phone = '123-456-7890'
+phone_clean = phone.replace('-', '')
+print(f'Phone with dashes: {phone}')
+print(f'Phone without dashes: {phone_clean}')
+
