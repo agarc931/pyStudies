@@ -102,3 +102,23 @@ print(f'Starts with EMP: {starts_with_emp}')
 print(f'Clean email: {clean_email}')
 print(f'Ends with .com: {ends_with_com}')
 
+print("\n---------------------------------------------------\n")
+# .isupper() - returns True if the string has at least one letter and
+#              all of its letters are uppercase. Characters that are
+#              not letters are ignored.
+badge_is_upper = name_badge.isupper()
+print(f'Badge is uppercase: {badge_is_upper}')
+
+# .islower() - returns True if the string has at least one letter and all
+#              of its letters are lowercase. Characters that are not
+#              letters are ignored.
+email_is_lower = clean_email.islower()
+print(f'Email is lowercase: {email_is_lower}')
+
+# .count(substring) - returns the number of non-overlapping occurrences of
+#                     a substring in a string.
+dot_count = clean_email.count('.')
+dash_count = employee_code.count('-')
+
+print(f'Dots in email: {dot_count}')
+print(f'Dashes in code: {dash_count}')
