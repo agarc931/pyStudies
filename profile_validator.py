@@ -72,3 +72,33 @@ phone_clean = phone.replace('-', '')
 print(f'Phone with dashes: {phone}')
 print(f'Phone without dashes: {phone_clean}')
 
+# .split(separator) - splits a string into a list of substrings at each
+#                     occurrence of separator
+# list - an ordered collection of values, written inside square brackets []
+#        separated by commas.
+full_address = '123 Main Street, Springfield, IL'
+address_parts = full_address.split(', ')
+print(f'Address parts: {address_parts}')
+
+# .join(list) - the opposite of split() joins a list of strings into one
+#               string using a separator.
+rejoined = ' | '.join(address_parts)
+print(f'Rejoined: {rejoined}')
+
+# .startswith() - returns a boolean value, True if the string begins with 
+#                 a given prefix, otherwise False.
+employee_code = 'EMP-2024-SD'
+starts_with_emp = employee_code.startswith('EMP')
+
+# .endswith() - returns a boolean value, True if the string ends with 
+#               a given suffix, otherwise False.
+ends_with_com = clean_email.endswith('.com')
+
+## Displaying full profile for Sarah Davis ##
+print("\n------------Sarah Davis Verification--------------\n")
+
+print(f'Code: {employee_code}')
+print(f'Starts with EMP: {starts_with_emp}')
+print(f'Clean email: {clean_email}')
+print(f'Ends with .com: {ends_with_com}')
+
