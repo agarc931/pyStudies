@@ -35,3 +35,22 @@ if response is None:
 else:
     print('An answer was given') # An answer was given
 
+# Using 'if not response' instead would treat both 'False' and 'None' alike
+# The identity check distinguishes a negative answer from a missing answer.
+
+### Checking for 'True' and 'False' ###
+
+# you can also use identity to check specifically for the boolean objects:
+response = False
+
+print(response is True) # False
+print(response is False) # True
+print(response is not None) # True
+
+# These checks ask whether 'response' is exactly 'True' 'False', or an 
+# object other than 'None'. They do not simply test truthiness.
+
+# for ordinary boolean flags, use direct truth tests such as: 'if is_ready'
+# or 'if not is_ready'. Use 'is True' or 'is False' when you specifically 
+# need to distinguish a boolean object from other possible values, as with 
+# a response that can also be 'None'
