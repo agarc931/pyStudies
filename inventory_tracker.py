@@ -34,6 +34,13 @@ def make_fried_egg(available_eggs):
         print("Could not make a fried egg. Not enough eggs!")
     return available_eggs
 
-# run
+# check inventory
+check_kitchen_stock()
+
+# updating inventory
+available_eggs = make_fried_egg(available_eggs)
+
+# check stock again
 check_kitchen_stock()
 use_eggs(available_eggs, 1)
+
