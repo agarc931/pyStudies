@@ -56,3 +56,24 @@ pizza.get('toppings',[])    # # ['mozzarella', 'basil']
 pizza.keys() # dict_keys(['name', 'price', 'calories_per_slice', 'toppings'])
 pizza.values() # dict_values(['Margherita', 8.9, 250, ['mozzarella', 'basil']])
 
+# the items() method returns a view object with all the key-value pairs in the
+# dictionary, including both the keys and values.
+
+pizza.items() # dict_items([('name', 'Margherita'), ('price', 8.9), ('calories_per_slice', 250), ('toppings', ['mozzarella', 'basil'])])
+
+# The clear() method removes all the key-value pairs from the dictionary
+
+pizza.clear()
+
+# the pop() method removes the key-value pair with the key that you specify as the first argument
+# and returns its value. If the key doesn't exist, it returns the default value that you specify
+# as the second argument.
+# if the key doesn't exist and you dont pass a default value, a KeyError is raised.
+
+pizza.pop('price', 10)
+print(pizza)
+# pizza.pop('total_price')      KeyError
+
+# .popitem() - removes the last inserted item
+pizza.popitem()
+print(pizza)
