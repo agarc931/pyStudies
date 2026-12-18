@@ -39,3 +39,7 @@ for num in range(-40, 0, 10):        # counting positive the output is heading t
     print(num)
 
 print('---------------------------------------------------------------')
+# Using range to create a list using a constructor.
+print('Creating a list using range:')
+numbers = list(range(2,11,2))       # [2, 4, 6, 8, 10]
+print(numbers)
