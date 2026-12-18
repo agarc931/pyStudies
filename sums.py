@@ -10,3 +10,9 @@ print(total) # Result: 50
 numbers = [5, 10, 15, 20]
 total = sum(numbers, 10) # positional argument
 print(total) # 60
+
+# can also use the start argument as a keyword like this:
+
+numbers = [5, 10, 15, 20]
+total = sum(numbers, start=10) # keyword argument
+print(total) # 60
