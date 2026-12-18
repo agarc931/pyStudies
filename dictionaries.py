@@ -42,3 +42,17 @@ pizza['tax'] = 0.20    # there's a new key called tax with a float value
 pizza['name'] = 'Margherita'  # now the value of the 'name' key has been updated.
 
 ## dictionary methods
+# get() - retrieves the value associated with a key. Similar to the bracket notation.
+# dictionary.get(key, default)
+
+pizza.get('toppings',[])    # # ['mozzarella', 'basil']
+
+# if the toppings key doesn't exist, it will return an empty list, which is the default 
+# value that we are passing here as the second argument.
+
+# The keys() and values() methods return a view object with all the keys and values
+# in the dictionary respectively
+
+pizza.keys() # dict_keys(['name', 'price', 'calories_per_slice', 'toppings'])
+pizza.values() # dict_values(['Margherita', 8.9, 250, ['mozzarella', 'basil']])
+
