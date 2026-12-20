@@ -52,3 +52,59 @@ cos_value = cos(angle_radians)
 print(sine_value) # 0.6427876096865393
 print(cos_value)  # 0.766044443118978
 
+# This is helpful but can result in naming conflicts if you 
+# aslready have functions or variables with the same name
+# defined in the script itself.
+
+# you can add a * to import everything that the module makes
+# public, but you want to import it so that you dont need to 
+# use the name of the module as a prefix.
+
+from math import *
+print(sqrt(36))  # 6.0
+print(pow(5, 2)) # 25.0
+print(exp(1))    # 2.718281828459045
+
+# This is generally discouraged because it can lead to 
+# namespace collisions, and make it harder to know where 
+# certain names aree coming from.
+
+# Import statements work exactly the same for functions
+# classes, constants, variables, and any other elements
+
+# constant in the math module, the number pi
+print(math.pi)
+
+# An example of a clas from the datetime module. We create a 
+# date object to a variable and access the day, month, and year
+# individually using dot notation
+
+import datetime
+birthday = datetime.date(2006, 9, 16)
+print(birthday.day)
+print(birthday.month)
+print(birthday.year)
+
+# The if __name__ == '__main__' idiom
+# __name__ is a special built-in variable in python.
+
+# when a python file is executed directly, Python sets the
+# value of this variable to the string '__main__'
+
+# If the python file is imported as a module into another 
+# python script, the value of the __name__ variable is set to
+# the name of that module (usually the file name without .py)
+
+# This is why you'll often find this conditional in Python
+# scripts. It contains the code that you want to run only
+# if the Python script is running as the main program
+if __name__ == '__main__':
+    pass
+
+# if the script is imported as a module, the code within that
+# block doesnt run.
+
+# It allows Python scripts to have two purposes. They can be
+# run directly to execute their main logic, or they can be
+# imported into another module without executing their main
+# logic.
