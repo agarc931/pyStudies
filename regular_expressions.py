@@ -30,3 +30,33 @@ import re
 sentence = 'The cat sat on the mat.'
 print(re.search('cat', sentence))
 # <re.Match object; span=(4, 7), match='cat'>
+
+# When re.search finds the pattern anywhere in the string, it 
+# returns a match object. The printed match object tells you 
+# two things: the text matched the pattern and the location
+# of the match (start index, end index)
+
+# You can also get this information from the match object with 
+# its group and span methods
+
+result = re.search('cat', sentence)
+
+print(result.group()) # cat
+print(result.span())  # (4, 7)
+
+# When the pattern is not found, re.search returns None.
+
+print(re.search('dog', sentence)) # None
+
+# By default, regex matching is case sensitive. This means 
+# that the pattern 'Cat' does not match the text cat:
+
+print(re.search('Cat', sentence)) # None
+
+# To change how a pattern is matched, you can pass a flag as the 
+# third argument to re.search. The re.IGNORECASE flag makes the 
+# search case insensitive, so uppercase and lowercase letters 
+# are treated as the same: 
+
+print(re.search('Cat', sentence, re.IGNORECASE))
+# <re.Match object; span=(4, 7), match='cat'>
