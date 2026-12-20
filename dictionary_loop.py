@@ -44,3 +44,48 @@ for product, price in products.items():
     print(product, products[product])
 
 # Using enumerate() to track a counter
+# iterating over the key-value pairs while keeping track of
+# a counter. Essentially acts as an index or count for that
+# element within the loop.
+
+# returns an enumerate object, which assigns an integer to
+# each key-value pair, like a counter.
+
+# can start the counter from any number, but by default, it
+# starts from 0.
+
+# let's iterate over the products dictionary.
+print('\nIterating using enumerate():')
+for product in enumerate(products):
+    print(product)
+
+# Can assign the values to separate loop variables.
+# index and product for our example below. This is
+# what you will commonly see when you work with enumerate()
+print('\nIterating with enumerate() using 2 variables:')
+for index, product in enumerate(products):
+    print(index, product)
+
+# Using enumerate() with Values and Items:
+# If you need to iterate over the values, you can replace 
+# products by products.values()
+print('\nIterating with enumerate() passing values:')
+for price in enumerate(products.values()):
+    print(price)
+
+# can also use 2 separate values
+print('\nIterating with enumerate() passing values using 2 variables:')
+for index, price in enumerate(products.values()):
+    print(index, price)
+
+# can use items() you can get the entire key-value pair in 
+# addition to the 'index' or 'counter'
+print('\nIterating with items() with a counter:')
+for index, product in enumerate(products.items()):
+    print(index, product)
+
+# Customizing the starting count
+# pass a second argument to the enumerate() see example below
+print('\nCustomizing starting count:')
+for index, product in enumerate(products.items(), 1):
+    print(index, product)
