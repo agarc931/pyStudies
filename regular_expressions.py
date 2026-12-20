@@ -60,3 +60,4 @@ print(re.search('Cat', sentence)) # None
 
 print(re.search('Cat', sentence, re.IGNORECASE))
 # <re.Match object; span=(4, 7), match='cat'>
+
