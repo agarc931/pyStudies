@@ -25,4 +25,23 @@ menu = 'Coffee costs 3 dollars, tea costs 2, and cake costs 5.'
 print(re.findall(r'\d+', menu)) # ['3', '2', '5']
 print(re.findall(r'\d+', 'No numbers here')) # []
 
-# sub() - 
+# sub() - replaces every match of a pattern with another string
+#    returns a new string
+message = 'My phone number is 555 0123'
+print(re.sub(r'\d', '*', message))
+# My phone number is *** ****
+
+# also has 2 optional parameters : count and flags
+# count - limits how many matches get replaced
+message = 'My phone number is 555 0123'
+print(re.sub(r'\d', '*', message, count=3))
+# My phone number is *** 0123
+
+# flags - such as re.IGNORECASE
+sentence = 'Cat and cat'
+print(re.sub('cat', 'dog', sentence, flags=re.IGNORECASE))
+# dog and dog
+
+# Always pass count and flags as keyword arguments. If you pass 
+# re.IGNORECASE as the fourth positional argument, Python will 
+# treat it as the value of count instead.
